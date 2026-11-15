@@ -38,7 +38,7 @@ public class Spawner: MonoBehaviour
 
     private void SpawnUnits(IThemeFactory themeFactory, int amount)
     {
-        for (int i = 0; 1 < amount; i++)
+        for (int i = 0; i < amount; i++)
         {
             SpawnUnit(themeFactory);
         }

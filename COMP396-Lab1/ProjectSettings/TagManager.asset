@@ -7,6 +7,9 @@ TagManager:
   - HarvestingPlot
   - StorageUnit
   - MarketStand
+  - Ground
+  - CinemachineTarget
+  - Enemy
   layers:
   - Default
   - TransparentFX
@@ -14,7 +17,7 @@ TagManager:
   - 
   - Water
   - UI
-  - 
+  - Boid
   - 
   - 
   - 
