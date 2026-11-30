@@ -3525,6 +3525,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -1034107163603332626, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -1034107163603332626, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
       propertyPath: 'managedReferences[6740764196588224814]'
       value: 'Unity.Behavior Unity.Behavior.BlackboardVariable`1[[UnityEngine.Transform, UnityEngine.CoreModule]]'
       objectReference: {fileID: 0}
@@ -3645,6 +3649,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3348247248717684331, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3348247248717684331, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
       propertyPath: _goEventChannel
       value: 
       objectReference: {fileID: 11400000, guid: 6e4c0337e56bd304995fb726fdfd1181, type: 2}
@@ -3658,7 +3666,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3947299875860271318, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 26.1
       objectReference: {fileID: 0}
     - target: {fileID: 3947299875860271318, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3666,7 +3674,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3947299875860271318, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 22.6
       objectReference: {fileID: 0}
     - target: {fileID: 3947299875860271318, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3695,6 +3703,10 @@ PrefabInstance:
     - target: {fileID: 3947299875860271318, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6593882141151105885, guid: 9f01c0dbb2690ab46b69d2e074ecc6b8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3822,8 +3834,8 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 745958336}
-  - {fileID: 2052619397}
   - {fileID: 1593506045}
+  - {fileID: 2052619397}
   - {fileID: 18182691}
   - {fileID: 955008532}
   - {fileID: 960653168}

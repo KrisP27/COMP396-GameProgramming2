@@ -4,12 +4,13 @@ using UnityEngine;
 public class Guard : MonoBehaviour
 {
     [SerializeField] private AudioClip _dyingDuckSound;
-    [SerializeField] private BehaviorGraph _graph;
     [SerializeField] private GameObjectEventChannel _goEventChannel;
+
+    private BehaviorGraphAgent _agent;
 
     private void Awake()
     {
-        _graph = GetComponent<BehaviorGraphAgent>().Graph;
+        _agent = GetComponent<BehaviorGraphAgent>();
         _goEventChannel.OnEventRaised += UpdateGraphReferences;
     }
 
@@ -21,6 +22,9 @@ public class Guard : MonoBehaviour
 
     private void UpdateGraphReferences(GameObject goRef)
     {
-        _graph.BlackboardReference.SetVariableValue("EnemyReference", goRef);
+        if (_agent != null && _agent.BlackboardReference != null)
+        {
+            _agent.BlackboardReference.SetVariableValue("EnemyReference", goRef);
+        }
     }
 }
