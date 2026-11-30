@@ -4,6 +4,7 @@ using TMPro;
 
 public class MainGameController : MonoBehaviour
 {
+    [SerializeField] private GameObjectEventChannel _goEvent;
     [SerializeField] private BoolEventChannel _boolEvent;
     [SerializeField] private TMP_Text _uiText;
     [SerializeField] private GameObject _playerPrefab;
@@ -13,7 +14,7 @@ public class MainGameController : MonoBehaviour
     private float timer = 0f;
     private bool _chasePlayer = false;
 
-    private void OnEnable()
+    private void Start()
     {
         GameObject playerBody = Instantiate(_playerPrefab, Vector3.zero, Quaternion.identity);
         GameObject playerFollowCam = Instantiate(_playerFollowCam, Vector3.zero, Quaternion.identity);
@@ -22,6 +23,7 @@ public class MainGameController : MonoBehaviour
             TrackingTarget = playerBody.transform.GetChild(0).transform
         };
         Instantiate(_mainCam, Vector3.zero, Quaternion.identity);
+        _goEvent?.RaiseEvent(playerBody);
     }
 
     private void Update()

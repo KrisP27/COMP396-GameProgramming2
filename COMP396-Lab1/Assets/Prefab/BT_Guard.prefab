@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 7749887865406952207}
   - component: {fileID: 6593882141151105885}
   - component: {fileID: -1034107163603332626}
+  - component: {fileID: 3348247248717684331}
   m_Layer: 0
   m_Name: BT_Guard
   m_TagString: Enemy
@@ -154,6 +155,8 @@ MonoBehaviour:
   m_BlackboardVariableOverridesList:
   - rid: 6740764196588224812
   - rid: 6740764196588224813
+  - rid: 6740764521133507379
+  - rid: 6740764521133507380
   m_OriginalGraph: {fileID: 0}
   m_IsInitialised: 0
   m_IsStarted: 0
@@ -176,3 +179,34 @@ MonoBehaviour:
           m_Value1: 311259958091623067
         Name: Waypoints
         m_Value: []
+    - rid: 6740764521133507379
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 6890650173319687988
+          m_Value1: 68393423988843617
+        Name: Enemy
+        m_Value: {fileID: 0}
+    - rid: 6740764521133507380
+      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 10184079272741573610
+          m_Value1: 1071186645290467372
+        Name: PlayerTag
+        m_Value: 
+--- !u!114 &3348247248717684331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3858790442216519254}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3de3f97ab924a8479affe98df2117de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Core::Guard
+  _dyingDuckSound: {fileID: 8300000, guid: d0751be51a986e441b1f89c41ae58b61, type: 3}
+  _graph: {fileID: 0}
+  _goEventChannel: {fileID: 0}
