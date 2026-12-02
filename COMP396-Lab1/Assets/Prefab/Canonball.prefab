@@ -155,6 +155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8660730c3f9179d498c1745c81bc96e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Core::CanonBall
+  _goEvent: {fileID: 11400000, guid: 6e4c0337e56bd304995fb726fdfd1181, type: 2}
 --- !u!82 &-5686285427235725838
 AudioSource:
   m_ObjectHideFlags: 0

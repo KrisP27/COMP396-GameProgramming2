@@ -3,7 +3,6 @@ using UnityEngine;
 
 public class Guard : MonoBehaviour
 {
-    [SerializeField] private AudioClip _dyingDuckSound;
     [SerializeField] private GameObjectEventChannel _goEventChannel;
 
     private BehaviorGraphAgent _agent;
@@ -16,7 +15,6 @@ public class Guard : MonoBehaviour
 
     private void OnDestroy()
     {
-        AudioSource.PlayClipAtPoint(_dyingDuckSound, transform.position);
         _goEventChannel.OnEventRaised -= UpdateGraphReferences;
     }
 

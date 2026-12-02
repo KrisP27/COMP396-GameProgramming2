@@ -10,6 +10,7 @@ public class MainGameController : MonoBehaviour
     [SerializeField] private GameObject _playerPrefab;
     [SerializeField] private GameObject _playerFollowCam;
     [SerializeField] private GameObject _mainCam;
+    [SerializeField] private AudioClip _dyingAudio;
 
     private float timer = 0f;
     private bool _chasePlayer = false;
@@ -24,6 +25,27 @@ public class MainGameController : MonoBehaviour
         };
         Instantiate(_mainCam, Vector3.zero, Quaternion.identity);
         _goEvent?.RaiseEvent(playerBody);
+        _goEvent.OnEventTypeRaised += DebugEventLog;
+    }
+
+    private void OnDisable()
+    {
+        _goEvent.OnEventTypeRaised -= DebugEventLog;
+    }
+
+    private void DebugEventLog(GameObject go, EventType eventType)
+    {
+        switch (eventType)
+        {
+            case EventType.Death:
+                AudioSource.PlayClipAtPoint(_dyingAudio, go.transform.position);
+                break;
+            case EventType.SpawnParticle:
+                Debug.Log($"[GameObjectEventType] - {go.name} at {go.transform.position} on a event of {eventType}");
+                break;
+            default:
+                break;
+        }
     }
 
     private void Update()

@@ -189,6 +189,7 @@ MonoBehaviour:
   _playerPrefab: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
   _playerFollowCam: {fileID: 8762286023885395077, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
   _mainCam: {fileID: 9005220659476430823, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+  _dyingAudio: {fileID: 8300000, guid: d0751be51a986e441b1f89c41ae58b61, type: 3}
 --- !u!4 &208008170
 Transform:
   m_ObjectHideFlags: 0
